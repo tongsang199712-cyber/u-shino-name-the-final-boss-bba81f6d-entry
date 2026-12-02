@@ -1,0 +1,1 @@
+Build an entry for the make.fun bounty "Name the Final Boss": a Node program (main.ts) that writes one boss name — "Vexmorath, the Hollow Crown" (27 characters) — as a single line with no trailing newline to /output/entry.txt, validates the 1–60 character single-line gate itself, reads the file back to confirm it matches, and prints the character count and the line.
